@@ -13,10 +13,108 @@ namespace CinemaManager_Yesmine.Controllers
     {
         private readonly CinemaDbContext _context;
 
+        //MOVIESANDTHEIRPRODS
         public MoviesController(CinemaDbContext context)
         {
             _context = context;
         }
+        public async Task<IActionResult> MoviesAndTheirProds()
+        {
+            var movies = _context.Movies
+                                 .Include(m => m.Producer);
+
+            return View(await movies.ToListAsync());
+        }
+
+        //MoviesAndTheirProds_UsingModel
+        public IActionResult MoviesAndTheirProds_UsingModel()
+        {
+            var result =
+                from m in _context.Movies
+                join p in _context.Producers
+                on m.ProducerId equals p.Id
+                select new CinemaManager_Yesmine.Models.Cinema.ProdMovie
+                {
+                    mTitle = m.Title,
+                    mGenre = m.Genre,
+                    pName = p.Name,
+                    pNat = p.Nationality
+                };
+
+            return View(result.ToList());
+        }
+
+        //MyMovies
+        public IActionResult MyMovies(int id)
+        {
+            var result =
+                from m in _context.Movies
+                join p in _context.Producers
+                on m.ProducerId equals p.Id
+                where p.Id == id
+                select new CinemaManager_Yesmine.Models.Cinema.ProdMovie
+                {
+                    mTitle = m.Title,
+                    mGenre = m.Genre,
+                    pName = p.Name,
+                    pNat = p.Nationality
+                };
+
+            return View(result.ToList());
+        }
+
+        //search by title
+        public IActionResult SearchByTitle(string critere)
+        {
+            var movies = from m in _context.Movies select m;
+
+            if (!string.IsNullOrEmpty(critere))
+            {
+                movies = movies.Where(m => m.Title.Contains(critere));
+            }
+
+            return View(movies.ToList());
+        }
+
+        //search by genre
+        public IActionResult SearchByGenre(string critere)
+        {
+            var movies = from m in _context.Movies select m;
+
+            if (!string.IsNullOrEmpty(critere))
+            {
+                movies = movies.Where(m => m.Genre.Contains(critere));
+            }
+
+            return View(movies.ToList());
+        }
+
+        public IActionResult SearchBy2(string genre, string title)
+        {
+            var movies = _context.Movies.AsQueryable();
+
+            // filtre par titre
+            if (!string.IsNullOrEmpty(title))
+            {
+                movies = movies.Where(m => m.Title.Contains(title));
+            }
+
+            // filtre par genre
+            if (!string.IsNullOrEmpty(genre) && genre != "All")
+            {
+                movies = movies.Where(m => m.Genre == genre);
+            }
+
+            // récupérer tous les genres
+            ViewBag.Genres = _context.Movies
+                                     .Select(m => m.Genre)
+                                     .Distinct()
+                                     .ToList();
+
+            return View(movies.ToList());
+        }
+
+
 
         // GET: Movies
         public async Task<IActionResult> Index()
@@ -159,5 +257,6 @@ namespace CinemaManager_Yesmine.Controllers
         {
             return _context.Movies.Any(e => e.Id == id);
         }
+
     }
 }

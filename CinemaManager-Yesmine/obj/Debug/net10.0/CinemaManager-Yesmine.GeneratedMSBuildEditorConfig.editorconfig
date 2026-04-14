@@ -58,6 +58,34 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Movies/MoviesAndTheirProds.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXE1vdmllc0FuZFRoZWlyUHJvZHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Movies/MoviesAndTheirProds_UsingModel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXE1vdmllc0FuZFRoZWlyUHJvZHNfVXNpbmdNb2RlbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Movies/MoviesAndTheirProds_UsingModel1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXE1vdmllc0FuZFRoZWlyUHJvZHNfVXNpbmdNb2RlbDEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Movies/MyMovies.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXE15TW92aWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Movies/SearchBy2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXFNlYXJjaEJ5Mi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Movies/SearchByGenre.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXFNlYXJjaEJ5R2VucmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Movies/SearchByTitle.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTW92aWVzXFNlYXJjaEJ5VGl0bGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Producers/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjZXJzXENyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
@@ -76,6 +104,18 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Producers/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjZXJzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Producers/ProdsAndTheirMovies.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjZXJzXFByb2RzQW5kVGhlaXJNb3ZpZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Producers/ProdsAndTheirMovies_UsingModel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjZXJzXFByb2RzQW5kVGhlaXJNb3ZpZXNfVXNpbmdNb2RlbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Producers/ProdsAndTheirMovies_UsingModel1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjZXJzXFByb2RzQW5kVGhlaXJNb3ZpZXNfVXNpbmdNb2RlbDEuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/LENOVO/source/repos/CinemaManager-Yesmine/CinemaManager-Yesmine/Views/Shared/Error.cshtml]

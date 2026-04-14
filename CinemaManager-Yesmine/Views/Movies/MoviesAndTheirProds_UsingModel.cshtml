@@ -1,0 +1,29 @@
+﻿@model IEnumerable<CinemaManager_Yesmine.Models.Cinema.ProdMovie>
+
+@{
+    ViewData["Title"] = "MoviesAndTheirProds_UsingModel";
+}
+
+<h1>Movies And Their Producers (Using ViewModel)</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Movie</th>
+            <th>Genre</th>
+            <th>Producer</th>
+            <th>Nationality</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.mTitle</td>
+                <td>@item.mGenre</td>
+                <td>@item.pName</td>
+                <td>@item.pNat</td>
+            </tr>
+        }
+    </tbody>
+</table>

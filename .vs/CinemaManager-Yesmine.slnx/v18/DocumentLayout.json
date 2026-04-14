@@ -1,12 +1,299 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\SearchByTitle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CinemaManager-Yesmine\\Views\\Movies\\SearchByTitle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\producers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\producers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\producers\\prodsandtheirmovies_usingmodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\producers\\prodsandtheirmovies_usingmodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\controllers\\producerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\controllers\\producerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\movies\\moviesandtheirprods.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\movies\\moviesandtheirprods.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\models\\cinema\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\models\\cinema\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\models\\cinema\\prodmovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\models\\cinema\\prodmovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\producers\\prodsandtheirmovies_usingmodel1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\producers\\prodsandtheirmovies_usingmodel1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\movies\\moviesandtheirprods_usingmodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\movies\\moviesandtheirprods_usingmodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\movies\\moviesandtheirprods_usingmodel1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\movies\\moviesandtheirprods_usingmodel1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\movies\\mymovies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\movies\\mymovies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\models\\cinema\\cinemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\models\\cinema\\cinemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\models\\cinema\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\models\\cinema\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\views\\producers\\prodsandtheirmovies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\views\\producers\\prodsandtheirmovies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|c:\\users\\lenovo\\source\\repos\\cinemamanager-yesmine\\cinemamanager-yesmine\\models\\cinema\\producer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{841758A6-14AF-49D8-6575-DACE318445BF}|CinemaManager-Yesmine\\CinemaManager-Yesmine.csproj|solutionrelative:cinemamanager-yesmine\\models\\cinema\\producer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
-      "VerticalTabListWidth": 132,
-      "DocumentGroups": []
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SearchByTitle.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\SearchByTitle.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Movies\\SearchByTitle.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\SearchByTitle.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Movies\\SearchByTitle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T13:17:32.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdsAndTheirMovies_UsingModel.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T22:23:06.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MoviesAndTheirProds_UsingModel.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T22:02:43.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CinemaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\CinemaDbContext.cs",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Models\\Cinema\\CinemaDbContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\CinemaDbContext.cs",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Models\\Cinema\\CinemaDbContext.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:00:22.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MyMovies.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MyMovies.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Movies\\MyMovies.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MyMovies.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Movies\\MyMovies.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T09:43:56.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\Index.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Producers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\Index.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Producers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T09:36:30.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProdsAndTheirMovies_UsingModel1.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel1.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel1.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel1.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies_UsingModel1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T09:34:26.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MoviesAndTheirProds_UsingModel1.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel1.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel1.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel1.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds_UsingModel1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T09:26:19.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProdMovie.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\ProdMovie.cs",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Models\\Cinema\\ProdMovie.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\ProdMovie.cs",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Models\\Cinema\\ProdMovie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:43:06.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\Class.cs",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Models\\Cinema\\Class.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\Class.cs",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Models\\Cinema\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:43:01.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Producer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\Producer.cs",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Models\\Cinema\\Producer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\Producer.cs",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Models\\Cinema\\Producer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:34:51.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProdsAndTheirMovies.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Producers\\ProdsAndTheirMovies.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T08:20:30.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProducersController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Controllers\\ProducersController.cs",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Controllers\\ProducersController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Controllers\\ProducersController.cs",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Controllers\\ProducersController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:18:14.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\Index.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Movies\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\Index.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Movies\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T08:11:53.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MoviesAndTheirProds.cshtml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds.cshtml",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds.cshtml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds.cshtml",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Views\\Movies\\MoviesAndTheirProds.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T08:07:36.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:02:33.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\Movie.cs",
+              "RelativeDocumentMoniker": "CinemaManager-Yesmine\\Models\\Cinema\\Movie.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CinemaManager-Yesmine\\CinemaManager-Yesmine\\Models\\Cinema\\Movie.cs",
+              "RelativeToolTip": "CinemaManager-Yesmine\\Models\\Cinema\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:00:30.061Z"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,7 @@
 ﻿using CinemaManager_Yesmine.Models.Cinema;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace CinemaManager_Yesmine.Controllers
 {
@@ -11,6 +12,35 @@ namespace CinemaManager_Yesmine.Controllers
         public ProducersController(CinemaDbContext context)
         {
             _context = context;
+        }
+
+        //ProdsAndTheirMovies
+        public async Task<IActionResult> ProdsAndTheirMovies()
+        {
+            var producers = _context.Producers
+                                    .Include(p => p.Movies);
+
+            return View(await producers.ToListAsync());
+        }
+
+
+
+        //rodsAndTheirMovies_UsingModel
+        public IActionResult ProdsAndTheirMovies_UsingModel()
+        {
+            var result =
+                from p in _context.Producers
+                join m in _context.Movies
+                on p.Id equals m.ProducerId
+                select new CinemaManager_Yesmine.Models.Cinema.ProdMovie
+                {
+                    mTitle = m.Title,
+                    mGenre = m.Genre,
+                    pName = p.Name,
+                    pNat = p.Nationality
+                };
+
+            return View(result.ToList());
         }
 
         // GET: ProducersController

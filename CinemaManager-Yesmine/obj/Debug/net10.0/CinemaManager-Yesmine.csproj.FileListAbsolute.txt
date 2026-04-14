@@ -337,3 +337,4 @@ C:\Users\LENOVO\source\repos\CinemaManager-Yesmine\CinemaManager-Yesmine\bin\Deb
 C:\Users\LENOVO\source\repos\CinemaManager-Yesmine\CinemaManager-Yesmine\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\LENOVO\source\repos\CinemaManager-Yesmine\CinemaManager-Yesmine\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\LENOVO\source\repos\CinemaManager-Yesmine\CinemaManager-Yesmine\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\LENOVO\source\repos\CinemaManager-Yesmine\CinemaManager-Yesmine\obj\Debug\net10.0\CinemaManager-Yesmine.sourcelink.json

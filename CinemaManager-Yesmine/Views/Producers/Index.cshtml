@@ -9,6 +9,15 @@
 <p>
     <a asp-action="Create">Create New</a>
 </p>
+
+<p>
+    <a asp-action="ProdsAndTheirMovies_UsingModel">
+        Producers + Movies (Join LINQ)
+    </a>
+</p>
+
+
+
 <table class="table">
     <thead>
         <tr>
@@ -21,6 +30,7 @@
             <th>
                 @Html.DisplayNameFor(model => model.Email)
             </th>
+            <th>Movies</th>
             <th></th>
         </tr>
     </thead>
@@ -36,11 +46,16 @@
             <td>
                 @Html.DisplayFor(modelItem => item.Email)
             </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
-            </td>
+                <td>
+                    <a asp-controller="Movies"
+                       asp-action="MyMovies"
+                       asp-route-id="@item.Id">
+                        See Movies
+                    </a> |
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                </td>
         </tr>
 }
     </tbody>

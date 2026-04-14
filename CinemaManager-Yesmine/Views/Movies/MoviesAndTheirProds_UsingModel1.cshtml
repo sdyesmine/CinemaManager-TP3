@@ -1,0 +1,25 @@
+﻿@model IEnumerable<CinemaManager_Yesmine.Models.Cinema.ProdMovie>
+
+<h2>Movies and Their Producers</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Movie Title</th>
+            <th>Genre</th>
+            <th>Producer Name</th>
+            <th>Producer Nationality</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.mTitle</td>
+                <td>@item.mGenre</td>
+                <td>@item.pName</td>
+                <td>@item.pNat</td>
+            </tr>
+        }
+    </tbody>
+</table>

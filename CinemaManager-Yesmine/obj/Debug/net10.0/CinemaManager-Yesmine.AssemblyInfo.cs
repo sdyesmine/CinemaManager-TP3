@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CinemaManager-Yesmine")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+345eefda567de5122a84205ee266a844dedf20ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("CinemaManager-Yesmine")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CinemaManager-Yesmine")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

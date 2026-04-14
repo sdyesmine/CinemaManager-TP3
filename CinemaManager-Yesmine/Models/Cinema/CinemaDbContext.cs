@@ -19,7 +19,7 @@ public partial class CinemaDbContext : DbContext
 
     public virtual DbSet<Producer> Producers { get; set; }
 
-    public virtual DbSet<Table> Tables { get; set; }
+    
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         => optionsBuilder.UseSqlServer("Name=CinemaCS");
@@ -52,14 +52,7 @@ public partial class CinemaDbContext : DbContext
             entity.Property(e => e.Nationality).HasMaxLength(30);
         });
 
-        modelBuilder.Entity<Table>(entity =>
-        {
-            entity.HasKey(e => e.Id).HasName("PK__Table__3214EC0752823D59");
-
-            entity.ToTable("Table");
-
-            entity.Property(e => e.Id).ValueGeneratedNever();
-        });
+    
 
         OnModelCreatingPartial(modelBuilder);
     }
